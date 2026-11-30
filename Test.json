@@ -13,9 +13,9 @@
   },
   "update": {
     "enabled": true,
-    "deadlineMillis": 0,
-    "firstReminderMinutesBefore": 60,
-    "secondReminderMinutesBefore": 5,
+    "deadlineMillis": 1796058914000,
+    "firstReminderMinutesBefore": 3,
+    "secondReminderMinutesBefore": 1,
     "title": "Upcoming Update",
     "message": "A new update is available. Please backup your data before updating.",
     "forceTitle": "Update Required",
