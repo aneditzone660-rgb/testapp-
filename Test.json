@@ -1,0 +1,27 @@
+{
+  "welcome": {
+    "enabled": true,
+    "showOnce": false,
+    "title": "Welcome",
+    "message": "Welcome to our application. Enjoy your experience!",
+    "imageUrl": "https://i.ibb.co.com/67qTJt2z/IMG-20261028-122554-459.jpg",
+    "checkboxText": "Don't Show Again",
+    "laterText": "Later",
+    "buttonText": "Continue",
+    "buttonUrl": "https://t.me/anmodapks",
+    "cancelable": true
+  },
+  "update": {
+    "enabled": false,
+    "deadlineMillis": 0,
+    "firstReminderMinutesBefore": 60,
+    "secondReminderMinutesBefore": 5,
+    "title": "Upcoming Update",
+    "message": "A new update is available. Please backup your data before updating.",
+    "forceTitle": "Update Required",
+    "forceMessage": "Please update this application to continue.",
+    "updateUrl": "https://t.me/anmodapks",
+    "reminderButton": "Open and Backup Your Data",
+    "forceButton": "Update Now"
+  }
+}
