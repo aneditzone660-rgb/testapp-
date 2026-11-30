@@ -12,7 +12,7 @@
     "cancelable": true
   },
   "update": {
-    "enabled": false,
+    "enabled": true,
     "deadlineMillis": 0,
     "firstReminderMinutesBefore": 60,
     "secondReminderMinutesBefore": 5,
